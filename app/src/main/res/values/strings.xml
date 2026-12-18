@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">سجل ديوني الذكي</string>
+    <string name="tagline">إدارة وتنظيم التزاماتك المالية بكل سهولة ووضوح.</string>
+    <string name="add">إضافة دين</string>
+    <string name="empty">لا توجد سجلات بعد — اضغط «إضافة» للبدء</string>
+    <string name="total">الإجمالي</string>
+    <string name="count">العدد</string>
+    <string name="delete">حذف</string>
+    <string name="cancel">إلغاء</string>
+    <string name="save">حفظ</string>
+    <string name="field_title">دين</string>
+    <string name="field_value">المبلغ</string>
+</resources>
